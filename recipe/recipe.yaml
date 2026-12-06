@@ -40,7 +40,6 @@ requirements:
     - python-dateutil
     - pytz
     - sortedcontainers
-    - typing-extensions
     - wait_for2
 
 tests:
