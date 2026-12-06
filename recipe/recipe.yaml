@@ -1,5 +1,5 @@
 context:
-  version: "2.1.0"
+  version: "2.2.0"
 
 package:
   name: asyncua
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/asyncua/asyncua-${{ version }}.tar.gz
-  sha256: d741f5e21f189ac0a45b8dda13539c2d49d8d992b9b62d2758efe1bfd3d1454c
+  sha256: 44bd1843ce39cd7bcbcbdf00200560742139a3e411535a5a3cbbe326ea5c43b0
 
 build:
   noarch: python
@@ -40,7 +40,6 @@ requirements:
     - python-dateutil
     - pytz
     - sortedcontainers
-    - typing-extensions
     - wait_for2
 
 tests:
