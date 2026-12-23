@@ -1,5 +1,5 @@
 context:
-  version: "3.0.0"
+  version: "3.0.1"
 
 package:
   name: asyncua
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/asyncua/asyncua-${{ version }}.tar.gz
-  sha256: 3d4d85cf68d2a412c1bf434d7d5ae9e280a29fab44eb295591b509a2517d1cf0
+  sha256: c5f0da147a2f428e6278828e12025cb7b2ebd45e77fa1f0019535b9047d29424
 
 build:
   noarch: python
